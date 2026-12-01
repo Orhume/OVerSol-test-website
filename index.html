@@ -3,11 +3,15 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#070C10" />
 <title>O'VerSol — Simplifying Life. Engineering Possibilities.</title>
-<meta name="description" content="O'VerSol is an engineering-driven technology and innovation company building software, intelligent systems and automation that make everyday life and work simpler." />
+<meta name="description" content="O'VerSol is an engineering-driven technology and innovation company turning complex challenges into practical software, connected systems and intelligent automation." />
 <meta property="og:title" content="O'VerSol — Simplifying Life. Engineering Possibilities." />
-<meta property="og:description" content="Technology · Engineering · Innovation. An engineering-driven technology and innovation company." />
+<meta property="og:description" content="Technology · Engineering · Innovation. Practical software, connected systems and intelligent automation." />
 <meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="O'VerSol — Simplifying Life. Engineering Possibilities." />
+<meta name="twitter:description" content="Practical software, connected systems and intelligent automation." />
 <link rel="icon" href="assets/img/logo-symbol-gold.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -45,14 +49,14 @@
   <!-- ============ HERO ============ -->
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="hero" id="hero">
 
   <div class="hero-bg" aria-hidden="true">
 
     <!-- Desktop video -->
     <video
       class="hero-video hero-video-desktop"
-      autoplay muted loop playsinline
+      muted loop playsinline
       preload="none"
       poster="assets/img/wave-hero.webp"
     >
@@ -62,7 +66,7 @@
     <!-- Mobile video -->
     <video
       class="hero-video hero-video-mobile"
-      autoplay muted loop playsinline
+      muted loop playsinline
       preload="none"
       poster="assets/img/wave-mobile.webp"
     >
@@ -86,9 +90,10 @@
 
       <p class="hero-text">
         We are an engineering-driven technology and innovation company.
-        We combine forward deployed engineering, systems analysis and
-        software development to build software, intelligent systems
-        and automation that make everyday life and work simpler.
+        We bring together systems thinking, software engineering and
+        intelligent automation to solve real operational problems. From
+        digital products to connected systems, we turn complex challenges
+        into technology that makes everyday life and work simpler.
       </p>
 
       <div class="hero-actions">
@@ -119,7 +124,7 @@
       </div>
       <div class="stat">
         <svg class="stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.4 9.4l6-.8z"/></svg>
-        <p class="stat-value">5+</p>
+        <p class="stat-value">4</p>
         <p class="stat-label">Core Capabilities</p>
       </div>
       <div class="stat">
@@ -138,7 +143,7 @@
           <p class="eyebrow">What We Do</p>
           <h2 class="section-title">Engineering Across Every Layer</h2>
         </div>
-        <a href="#contact" class="link-arrow">View All Services
+        <a href="#services" class="link-arrow">View All Services
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -192,7 +197,7 @@
             <h3>O&rsquo;VerSol Solutions</h3>
             <p class="div-kicker">For Organisations &amp; Businesses</p>
             <p class="div-text">Engineering technology solutions for businesses, universities and institutions. We understand the operational challenge, design the system and deploy it into the real environment.</p>
-            <a href="#contact" class="link-arrow">Learn More
+            <a href="mailto:oversolhq@gmail.com?subject=O%27VerSol%20Solutions%20Enquiry" class="link-arrow">Discuss a Solution
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
             </a>
           </div>
@@ -206,7 +211,7 @@
             <h3>O&rsquo;VerSol Labs</h3>
             <p class="div-kicker">For Individuals &amp; The Future</p>
             <p class="div-text">Our innovation division for proprietary products, product research and new ventures — where recurring problems become products worth owning.</p>
-            <a href="#contact" class="link-arrow">Explore Labs
+            <a href="mailto:oversolhq@gmail.com?subject=O%27VerSol%20Labs%20Enquiry" class="link-arrow">Discuss an Idea
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
             </a>
           </div>
@@ -308,16 +313,20 @@
     </div>
 
     <div class="footer-col">
+      <h4>Connect</h4>
+      <a href="https://www.tiktok.com/@oversolhq" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://github.com/OVerSolhq" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+
+    <div class="footer-col">
       <h4>Contact</h4>
       <a href="mailto:oversolhq@gmail.com">oversolhq@gmail.com</a>
-      <span class="footer-muted">Nigeria &middot; International</span>
-      <span class="footer-muted">Nigeria-based, with an international outlook</span>
+      <span class="footer-muted">Nigeria &middot; Building for the world</span>
     </div>
   </div>
 
   <div class="shell footer-bottom">
     <p>&copy; <span id="year">2026</span> O&rsquo;VerSol. All rights reserved.</p>
-    <p class="footer-mantla">Nigeria &middot; International</p>
   </div>
 </footer>
 
@@ -325,27 +334,105 @@
   (function () {
     var toggle = document.getElementById('nav-toggle');
     var nav = document.getElementById('primary-nav');
+    var header = document.querySelector('.site-header');
+
+    function closeNav(restoreFocus) {
+      if (!toggle || !nav) return;
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+      if (restoreFocus) toggle.focus();
+    }
+
     if (toggle && nav) {
       toggle.addEventListener('click', function () {
         var open = nav.classList.toggle('is-open');
         toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       });
-      nav.addEventListener('click', function (e) {
-        if (e.target.classList.contains('nav-link')) {
-          nav.classList.remove('is-open');
-          toggle.setAttribute('aria-expanded', 'false');
+
+      nav.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeNav(false);
+      });
+
+      document.addEventListener('click', function (event) {
+        if (nav.classList.contains('is-open') &&
+            !nav.contains(event.target) &&
+            !toggle.contains(event.target)) {
+          closeNav(false);
+        }
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+          closeNav(true);
         }
       });
     }
-    document.getElementById('year').textContent = new Date().getFullYear();
 
-    var header = document.querySelector('.site-header');
+    var year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+
+    var navLinks = nav ? Array.prototype.slice.call(nav.querySelectorAll('.nav-link[href^="#"]')) : [];
+    function updateActiveNav() {
+      if (!navLinks.length) return;
+      var marker = window.scrollY + (header ? header.offsetHeight : 76) + 90;
+      var activeLink = navLinks[0];
+
+      navLinks.forEach(function (link) {
+        var target = document.querySelector(link.getAttribute('href'));
+        if (target && target.offsetTop <= marker) activeLink = link;
+      });
+
+      navLinks.forEach(function (link) {
+        var active = link === activeLink;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
     var onScroll = function () {
-      header.classList.toggle('is-scrolled', window.scrollY > 12);
+      if (header) header.classList.toggle('is-scrolled', window.scrollY > 12);
+      updateActiveNav();
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', updateActiveNav, { passive: true });
+
+    // Play only the video variant that matches the viewport. Keep the poster
+    // visible when autoplay is unavailable, and respect reduced-motion settings.
+    var heroVideos = Array.prototype.slice.call(document.querySelectorAll('.hero-video'));
+    var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var mobileQuery = window.matchMedia('(max-width: 860px)');
+
+    function updateHeroVideoPlayback() {
+      heroVideos.forEach(function (video) {
+        var isMobileVideo = video.classList.contains('hero-video-mobile');
+        var isActiveVariant = mobileQuery.matches ? isMobileVideo : !isMobileVideo;
+
+        if (motionQuery.matches || !isActiveVariant) {
+          video.pause();
+          return;
+        }
+
+        var playAttempt = video.play();
+        if (playAttempt && typeof playAttempt.catch === 'function') {
+          playAttempt.catch(function () {
+            // The poster remains as a graceful fallback if autoplay is blocked.
+          });
+        }
+      });
+    }
+
+    updateHeroVideoPlayback();
+    if (typeof motionQuery.addEventListener === 'function') {
+      motionQuery.addEventListener('change', updateHeroVideoPlayback);
+      mobileQuery.addEventListener('change', updateHeroVideoPlayback);
+    } else {
+      motionQuery.addListener(updateHeroVideoPlayback);
+      mobileQuery.addListener(updateHeroVideoPlayback);
+    }
 
     if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (entries) {
@@ -356,6 +443,7 @@
           }
         });
       }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
       document.querySelectorAll('.cap-card, .div-card, .work-card, .step, .stat').forEach(function (el) {
         el.classList.add('reveal');
         io.observe(el);
